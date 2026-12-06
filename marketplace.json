@@ -7,11 +7,11 @@
     {
       "name": "unseen-servant",
       "description": "Unseen Servant: a IA mestra a sua mesa de D&D 5e no Foundry VTT. Use /unseen-servant:configurar uma vez e /unseen-servant:jogar para jogar.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "source": {
         "source": "archive",
-        "url": "https://github.com/CristianoAlchaar/unseen-servant-dist/releases/download/v0.1.0/unseen-servant-plugin.zip",
-        "sha256": "9ba41e6d89351b9d5ee52af8265e7e5bd5ba2517d60f4876b3232edd4740a413"
+        "url": "https://github.com/CristianoAlchaar/unseen-servant-dist/releases/download/v0.2.0/unseen-servant-plugin.zip",
+        "sha256": "4f0e883755433209e40b1a0e7a365153c63bc8daac09afb8b4fb51a71eb41286"
       }
     }
   ]
