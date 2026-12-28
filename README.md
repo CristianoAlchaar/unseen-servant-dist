@@ -1,6 +1,6 @@
 # Unseen Servant — guia de instalação
 
-**A IA mestra a sua mesa de D&D 5e no Foundry VTT, pelo Claude.** Versão 0.2.0.
+**A IA mestra a sua mesa de D&D 5e no Foundry VTT, pelo Claude.** Versão 0.3.0.
 
 > Teste fechado: só para quem recebeu este link do autor. Leia a [licença](LICENSE.md).
 
